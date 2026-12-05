@@ -1,0 +1,787 @@
+{
+  "incident_id": 2,
+  "created_at": "2026-12-04T17:55:03.165429",
+  "generated_at": "2026-12-04T17:55:52.107346Z",
+  "severity": "Critical",
+  "score": 90,
+  "status": "open",
+  "simulation_mode": true,
+  "summary": "Critical ransomware-like activity detected: score=90/100, affected_files=36, modified_rate=36.0/min, renames=0",
+  "suspect_process": {
+    "status": "correlated_unknown_active",
+    "name": "msedge.exe",
+    "pid": 19376,
+    "note": "Best-effort correlation using process snapshots in the detection window; verify originating process independently on the host."
+  },
+  "triggered_signals": [
+    {
+      "signal": "rapid_encryption",
+      "triggered": true,
+      "weight": 40,
+      "contribution": 40,
+      "reason": "36 create/modify events in 60s (36.0/min)"
+    },
+    {
+      "signal": "mass_rename",
+      "triggered": false,
+      "weight": 30,
+      "contribution": 0,
+      "reason": "renames=0, extension_changes=0, suspicious_extensions=35"
+    },
+    {
+      "signal": "high_entropy",
+      "triggered": true,
+      "weight": 25,
+      "contribution": 25,
+      "reason": "average_entropy=7.869 across 36 sample(s)"
+    },
+    {
+      "signal": "cpu_spike",
+      "triggered": true,
+      "weight": 15,
+      "contribution": 15,
+      "reason": "max_process_cpu=105.6%"
+    },
+    {
+      "signal": "unknown_program",
+      "triggered": true,
+      "weight": 10,
+      "contribution": 10,
+      "reason": "active_unknown_processes=['Antigravity IDE.exe', 'msedge.exe', 'firefox.exe', 'python3.12.exe', 'servicehost.exe', 'uihost.exe']"
+    }
+  ],
+  "affected_file_count": 36,
+  "affected_files": [
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\.gitkeep",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_000.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_001.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_002.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_003.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_004.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_005.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_006.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_007.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_008.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_009.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_010.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_011.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_012.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_013.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_014.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_015.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_016.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_017.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_018.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_019.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_020.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_021.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_022.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_023.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_024.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_025.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_026.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_027.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_028.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_029.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_030.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_031.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_032.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_033.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_034.txt.locked"
+  ],
+  "evidence_directory": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z",
+  "evidence_copies": [
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\.gitkeep",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\.gitkeep",
+      "copied_at": "2026-12-04T17:55:03.059955Z",
+      "status": "copied",
+      "sha256": "6d6164fb124191a60e05b690026a25a4091921f3ae6be27fd75513f4bda1e182",
+      "file_size": 73,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_000.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_000.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.059955Z",
+      "status": "copied",
+      "sha256": "884e230d442428910fecef98732d63d605f7a5514cc98de5bdbd9506472cd10a",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_001.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_001.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.059955Z",
+      "status": "copied",
+      "sha256": "a1364bbdeffdaab4998f30481a2a51c967aaaa07c1d963c63cff2274b4dfab25",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_002.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_002.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.066591Z",
+      "status": "copied",
+      "sha256": "f19c911cb7bfb45529031fd6832771d2dcfbf873339c0bb7da614ebe102d9584",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_003.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_003.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.067580Z",
+      "status": "copied",
+      "sha256": "9e4dfba82e54191701c0c40093c1cf9bc3b53a43d3bd35567bd02019dc58f4c3",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_004.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_004.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.067580Z",
+      "status": "copied",
+      "sha256": "c8dd06987091ed4a3b819c2a196e67a24c4e0be75aff02613d8aba1fe50e5ac7",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_005.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_005.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.067580Z",
+      "status": "copied",
+      "sha256": "7bd3611efde247192674f9a2e70f1d49c82d87e9ca5b7f1a478502f83ef540a2",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_006.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_006.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.072162Z",
+      "status": "copied",
+      "sha256": "1d7fcdd9d42044faee359d7651963a79f1a91a5e195fc9f60ac33a3358367de8",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_007.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_007.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.074169Z",
+      "status": "copied",
+      "sha256": "30892538298826c8db4d2e66ecdd71945ccbb014472ab71b0e7859cf382b9b31",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_008.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_008.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.075481Z",
+      "status": "copied",
+      "sha256": "c6053b90184e9a45809dc30f7185575dccf78b7595dc197a89720c919c6e4cbe",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_009.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_009.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.075481Z",
+      "status": "copied",
+      "sha256": "a59196b2c45db595bb4ebddf5197ab2dae58274b4c8aee9066b182359a414fca",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_010.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_010.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.075481Z",
+      "status": "copied",
+      "sha256": "2578d30178dc364f5c50b59ee4ff9f92cd1ecaee10987fca1b443f314d907f6b",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_011.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_011.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.080119Z",
+      "status": "copied",
+      "sha256": "4ea3655af20b822ebc9138cc0f4b12c1e81aad5a99163a355763335d7e0f468e",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_012.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_012.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.082061Z",
+      "status": "copied",
+      "sha256": "62f44ddac596f645e0d21b1f16128ced1ef27c50b74fb7beba40c02654225231",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_013.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_013.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.082061Z",
+      "status": "copied",
+      "sha256": "a97c85bd0f21261b218bf2b62995816e0bf959d7c4ffe3645cac80d4b58c5fab",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_014.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_014.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.082061Z",
+      "status": "copied",
+      "sha256": "82a3f9bcdf9d9f1c3e1008e6f679b4fcabeabc805400cc02b49c1a4a655b0ede",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_015.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_015.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.086070Z",
+      "status": "copied",
+      "sha256": "fa1f70f98f8f64c4053b25ebb0dbe24b26b7d44e0540156a6f9c1d2813895b98",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_016.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_016.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.087078Z",
+      "status": "copied",
+      "sha256": "38d10473e309aea3908a6e3d380527ede0c849506b9a89ea4bfa39ae68907dfe",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_017.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_017.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.089084Z",
+      "status": "copied",
+      "sha256": "a30310f1d8f8354019ba2e5e9f6ba77ada92b7964d8319469612435f6b059209",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_018.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_018.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.089735Z",
+      "status": "copied",
+      "sha256": "d26e87770afe521e24d1013bbbe27b6d8345d2223430541f14c5a4cb740b6451",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_019.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_019.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.093211Z",
+      "status": "copied",
+      "sha256": "a7ea8ab4760eeb2ece02388d0d144d6814836cb068a8d363fe6c47b91f5d385b",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_020.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_020.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.097231Z",
+      "status": "copied",
+      "sha256": "e462d18862b3f9b1625d1573907565fe74b9154c16b254ad5bec3f645a58db67",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_021.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_021.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.100234Z",
+      "status": "copied",
+      "sha256": "03a96bca3a125958312c184a6a07d75a5ced4f12dc63bba2e02d5432a5cccb20",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_022.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_022.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.103434Z",
+      "status": "copied",
+      "sha256": "a35ca16d013e94226bb315b3131b20ab9007b5962f3ea5518ffc47a35b1ddeda",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_023.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_023.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.111819Z",
+      "status": "copied",
+      "sha256": "12233a29eec66acdc2ff0405c41dab8667e5b9316fe3a8b24486d154f7d1d5c4",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_024.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_024.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.124616Z",
+      "status": "copied",
+      "sha256": "bf1e364c72319c004f73c6a9ae004dc5389da89dfa56ebae119bf56c5011b487",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_025.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_025.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.130284Z",
+      "status": "copied",
+      "sha256": "54db6efdaf589c7db5d3a3b3fa2c026dd586f57cb35ff4fc39a22be2fb116e62",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_026.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_026.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.136679Z",
+      "status": "copied",
+      "sha256": "1b185ee625ff7376e2ca509645264e8149b52a2cb6fe41e5f39cc489348580d9",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_027.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_027.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.138679Z",
+      "status": "copied",
+      "sha256": "5d1d27b2a206f68008fb3bce0a957e1ac8cf141c27146818f12ace0ca9d43756",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_028.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_028.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.139088Z",
+      "status": "copied",
+      "sha256": "184f63846a05827575d1c9d767e82163764754ee8b6fde534b4429e90f2f5ece",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_029.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_029.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.143849Z",
+      "status": "copied",
+      "sha256": "ca9e3287e0216b9146dc0ca98b70e8a83ef55a693c3294cc6b1237415b802888",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_030.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_030.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.144860Z",
+      "status": "copied",
+      "sha256": "33fb659f3a91463b8cad9eea939531a9a3b9e1271e5a5744a1fdd3db396d819b",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_031.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_031.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.150895Z",
+      "status": "copied",
+      "sha256": "85e1c156ed04e1a221e1719a3f9f6185dfe8dc2fa56042225a2b70a4e8bead25",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_032.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_032.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.152874Z",
+      "status": "copied",
+      "sha256": "9c5f95aea5da975788012c1d5a7ae25925067ccfa22c2707c22b2b25f0ffc691",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_033.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_033.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.154738Z",
+      "status": "copied",
+      "sha256": "c3f17828ada702d30a558cb1b915ad340a2b53c089e2e420754ff8c89c3f0246",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_034.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T175503Z\\sim_doc_034.txt.locked",
+      "copied_at": "2026-12-04T17:55:03.158850Z",
+      "status": "copied",
+      "sha256": "84c26395e4985e4268660a1b4bb26c81fdb4f3245ab7ebb819ab8119c90ac5ca",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    }
+  ],
+  "timeline": [
+    {
+      "event_id": 106,
+      "timestamp": "2026-12-04T17:54:59.303855",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\.gitkeep",
+      "old_path": null,
+      "file_extension": "",
+      "entropy": 4.077223,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 107,
+      "timestamp": "2026-12-04T17:54:59.308798",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_000.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.976941,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 108,
+      "timestamp": "2026-12-04T17:54:59.310086",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_001.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.977574,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 109,
+      "timestamp": "2026-12-04T17:54:59.312086",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_002.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.976723,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 110,
+      "timestamp": "2026-12-04T17:54:59.316342",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_003.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.978688,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 111,
+      "timestamp": "2026-12-04T17:54:59.318848",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_004.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.979716,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 112,
+      "timestamp": "2026-12-04T17:54:59.318848",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_005.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.975662,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 113,
+      "timestamp": "2026-12-04T17:54:59.318848",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_006.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.9812,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 114,
+      "timestamp": "2026-12-04T17:54:59.323166",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_007.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.977411,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 115,
+      "timestamp": "2026-12-04T17:54:59.323166",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_008.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.977174,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 116,
+      "timestamp": "2026-12-04T17:54:59.323166",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_009.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.975809,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 117,
+      "timestamp": "2026-12-04T17:54:59.323166",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_010.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.97781,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 118,
+      "timestamp": "2026-12-04T17:54:59.330019",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_011.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.979182,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 119,
+      "timestamp": "2026-12-04T17:54:59.330019",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_012.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.976432,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 120,
+      "timestamp": "2026-12-04T17:54:59.330019",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_013.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.977307,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 121,
+      "timestamp": "2026-12-04T17:54:59.330019",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_014.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.977926,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 122,
+      "timestamp": "2026-12-04T17:54:59.335384",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_015.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.975554,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 123,
+      "timestamp": "2026-12-04T17:54:59.337125",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_016.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.977465,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 124,
+      "timestamp": "2026-12-04T17:54:59.337125",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_017.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.97567,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 125,
+      "timestamp": "2026-12-04T17:54:59.337125",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_018.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.976441,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 126,
+      "timestamp": "2026-12-04T17:54:59.337125",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_019.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.979928,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 127,
+      "timestamp": "2026-12-04T17:54:59.343538",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_020.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.977578,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 128,
+      "timestamp": "2026-12-04T17:54:59.343961",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_021.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.976078,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 129,
+      "timestamp": "2026-12-04T17:54:59.343961",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_022.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.979528,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 130,
+      "timestamp": "2026-12-04T17:54:59.343961",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_023.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.976464,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 131,
+      "timestamp": "2026-12-04T17:54:59.343961",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_024.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.975631,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 132,
+      "timestamp": "2026-12-04T17:54:59.343961",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_025.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.975355,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 133,
+      "timestamp": "2026-12-04T17:54:59.350859",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_026.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.977668,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 134,
+      "timestamp": "2026-12-04T17:54:59.353431",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_027.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.976399,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 135,
+      "timestamp": "2026-12-04T17:54:59.355334",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_028.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.976788,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 136,
+      "timestamp": "2026-12-04T17:54:59.355334",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_029.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.981629,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 137,
+      "timestamp": "2026-12-04T17:54:59.357799",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_030.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.977523,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 138,
+      "timestamp": "2026-12-04T17:54:59.360075",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_031.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.97956,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 139,
+      "timestamp": "2026-12-04T17:54:59.360075",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_032.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.977524,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 140,
+      "timestamp": "2026-12-04T17:54:59.360075",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_033.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.978916,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 141,
+      "timestamp": "2026-12-04T17:54:59.360075",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_034.txt.locked",
+      "old_path": null,
+      "file_extension": ".locked",
+      "entropy": 7.975936,
+      "entropy_status": "ok"
+    }
+  ],
+  "recommendations": [
+    "Review the event timeline and verify whether activity aligns with authorized backup, compression, or software deployment.",
+    "Inspect high-entropy modified files in the preserved quarantine copies to distinguish encrypted output from compressed archives.",
+    "Investigate correlated process 'msedge.exe' (executable path, parent process, and command-line history) before taking host containment action.",
+    "Preserve the quarantine evidence bundle and SHA-256 checksums for forensic review; originals were left untouched in simulation mode."
+  ]
+}

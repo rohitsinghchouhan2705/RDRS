@@ -1,0 +1,49 @@
+2026-12-04 23:07:47.985 | INFO     | system  | __main__:main:43 | Loaded RDRS v1.0.0 (env=development, simulation_mode=True, logs=R:\github_repos\Internmo-Projects\internmo-2\logs)
+2026-12-04 23:08:52.726 | INFO     | system  | __main__:main:112 | Loaded RDRS v1.0.0 (env=development, simulation_mode=True, logs=R:\github_repos\Internmo-Projects\internmo-2\logs)
+2026-12-04 23:08:52.738 | INFO     | system  | app.detectors.file_monitor:start:161 | FileMonitor started watching: ['R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox']
+2026-12-04 23:08:53.753 | INFO     | system  | app.detectors.file_monitor:stop:176 | FileMonitor stopped cleanly
+2026-12-04 23:08:53.754 | INFO     | system  | __main__:run_watch_cli:94 | Watch session ended. Total events: 0
+2026-12-04 23:19:51.403 | INFO     | system  | __main__:main:120 | Loaded RDRS v1.0.0 (env=development, simulation_mode=True, logs=R:\github_repos\Internmo-Projects\internmo-2\logs)
+2026-12-04 23:19:51.737 | INFO     | system  | app.database.async_writer:start:47 | AsyncPersistenceWorker started
+2026-12-04 23:19:55.250 | INFO     | system  | app.detectors.process_monitor:start:190 | ProcessMonitor started (interval=2.0s)
+2026-12-04 23:19:55.250 | INFO     | system  | app.detectors.file_monitor:start:161 | FileMonitor started watching: ['R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox']
+2026-12-04 23:19:55.250 | INFO     | system  | app.service:start:88 | RDRSService started
+2026-12-04 23:24:30.252 | INFO     | system  | __main__:main:120 | Loaded RDRS v1.0.0 (env=development, simulation_mode=True, logs=R:\github_repos\Internmo-Projects\internmo-2\logs)
+2026-12-04 23:24:44.338 | INFO     | system  | __main__:main:120 | Loaded RDRS v1.0.0 (env=development, simulation_mode=True, logs=R:\github_repos\Internmo-Projects\internmo-2\logs)
+2026-12-04 23:24:44.781 | INFO     | system  | app.database.async_writer:start:47 | AsyncPersistenceWorker started
+2026-12-04 23:24:48.809 | INFO     | system  | app.detectors.process_monitor:start:190 | ProcessMonitor started (interval=2.0s)
+2026-12-04 23:24:48.810 | INFO     | system  | app.detectors.file_monitor:start:161 | FileMonitor started watching: ['R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox']
+2026-12-04 23:24:48.810 | INFO     | system  | app.service:start:88 | RDRSService started
+2026-12-04 23:26:54.616 | INFO     | system  | app.detectors.file_monitor:stop:176 | FileMonitor stopped cleanly
+2026-12-04 23:26:54.620 | INFO     | system  | app.detectors.process_monitor:stop:199 | ProcessMonitor stopped
+2026-12-04 23:26:54.640 | INFO     | system  | app.database.async_writer:stop:80 | AsyncPersistenceWorker stopped
+2026-12-04 23:26:54.654 | INFO     | system  | app.service:stop:99 | RDRSService stopped
+2026-12-04 23:27:04.460 | INFO     | system  | __main__:main:120 | Loaded RDRS v1.0.0 (env=development, simulation_mode=True, logs=R:\github_repos\Internmo-Projects\internmo-2\logs)
+2026-12-04 23:27:04.481 | INFO     | system  | app.database.async_writer:start:47 | AsyncPersistenceWorker started
+2026-12-04 23:27:08.958 | INFO     | system  | app.detectors.process_monitor:start:190 | ProcessMonitor started (interval=2.0s)
+2026-12-04 23:27:08.963 | INFO     | system  | app.detectors.file_monitor:start:161 | FileMonitor started watching: ['R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox']
+2026-12-04 23:27:08.963 | INFO     | system  | app.service:start:88 | RDRSService started
+2026-12-04 23:27:23.141 | INFO     | system  | app.detectors.file_monitor:stop:176 | FileMonitor stopped cleanly
+2026-12-04 23:27:23.385 | INFO     | system  | app.detectors.process_monitor:stop:199 | ProcessMonitor stopped
+2026-12-04 23:27:23.481 | INFO     | system  | app.database.async_writer:stop:80 | AsyncPersistenceWorker stopped
+2026-12-04 23:27:23.484 | INFO     | system  | app.service:stop:99 | RDRSService stopped
+2026-12-04 23:27:23.485 | INFO     | system  | __main__:run_watch_cli:100 | Watch session ended. Total events: 0
+2026-12-04 23:27:48.067 | INFO     | system  | __main__:main:120 | Loaded RDRS v1.0.0 (env=development, simulation_mode=True, logs=R:\github_repos\Internmo-Projects\internmo-2\logs)
+2026-12-04 23:27:48.090 | INFO     | system  | app.database.async_writer:start:47 | AsyncPersistenceWorker started
+2026-12-04 23:27:52.207 | INFO     | system  | app.detectors.process_monitor:start:190 | ProcessMonitor started (interval=2.0s)
+2026-12-04 23:27:52.208 | INFO     | system  | app.detectors.file_monitor:start:161 | FileMonitor started watching: ['R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox']
+2026-12-04 23:27:52.208 | INFO     | system  | app.service:start:88 | RDRSService started
+2026-12-04 23:28:26.015 | INFO     | system  | app.detectors.file_monitor:stop:176 | FileMonitor stopped cleanly
+2026-12-04 23:28:26.015 | INFO     | system  | app.detectors.process_monitor:stop:199 | ProcessMonitor stopped
+2026-12-04 23:28:26.097 | INFO     | system  | app.database.async_writer:stop:80 | AsyncPersistenceWorker stopped
+2026-12-04 23:28:26.101 | INFO     | system  | app.service:stop:99 | RDRSService stopped
+2026-12-04 23:28:26.102 | INFO     | system  | __main__:run_watch_cli:100 | Watch session ended. Total events: 171
+2026-12-04 23:28:35.129 | INFO     | system  | __main__:main:120 | Loaded RDRS v1.0.0 (env=development, simulation_mode=True, logs=R:\github_repos\Internmo-Projects\internmo-2\logs)
+2026-12-04 23:28:35.560 | INFO     | system  | app.database.async_writer:start:47 | AsyncPersistenceWorker started
+2026-12-04 23:28:39.958 | INFO     | system  | app.detectors.process_monitor:start:190 | ProcessMonitor started (interval=2.0s)
+2026-12-04 23:28:39.959 | INFO     | system  | app.detectors.file_monitor:start:161 | FileMonitor started watching: ['R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox']
+2026-12-04 23:28:39.960 | INFO     | system  | app.service:start:88 | RDRSService started
+2026-12-04 23:36:23.950 | INFO     | system  | app.detectors.file_monitor:stop:176 | FileMonitor stopped cleanly
+2026-12-04 23:36:23.950 | INFO     | system  | app.detectors.process_monitor:stop:199 | ProcessMonitor stopped
+2026-12-04 23:36:24.039 | INFO     | system  | app.database.async_writer:stop:80 | AsyncPersistenceWorker stopped
+2026-12-04 23:36:24.055 | INFO     | system  | app.service:stop:99 | RDRSService stopped

@@ -1,0 +1,84 @@
+# Ransomware Detection and Response System (RDRS) Configuration
+# Safety baseline: simulation_mode is true and monitoring is scoped to data/sandbox by default.
+
+app:
+  name: RDRS
+  version: "1.0.0"
+  environment: development
+  simulation_mode: true
+
+database:
+  url: sqlite:///data/rdrs.db
+
+monitoring:
+  enabled: true
+  watch_paths:
+    - data/sandbox
+  recursive: true
+  process_snapshot_interval_seconds: 2
+  deduplication_window_seconds: 0.5
+
+entropy:
+  sample_bytes: 65536
+  high_entropy_threshold: 7.2
+
+detection:
+  window_seconds: 60
+  files_modified_per_minute_threshold: 30
+  rename_count_threshold: 20
+  extension_change_threshold: 10
+  average_entropy_threshold: 7.2
+  cpu_spike_threshold_percent: 80.0
+  suspicious_extensions:
+    - .locked
+    - .enc
+    - .encrypted
+    - .crypt
+    - .crypted
+    - .ransom
+    - .lock
+    - .crypto
+  known_safe_processes:
+    - System
+    - smss.exe
+    - csrss.exe
+    - wininit.exe
+    - services.exe
+    - lsass.exe
+    - svchost.exe
+    - explorer.exe
+    - SearchIndexer.exe
+    - MsMpEng.exe
+    - python.exe
+    - python3
+    - uvicorn
+    - code.exe
+    - git.exe
+
+scoring:
+  weights:
+    rapid_encryption: 40
+    mass_rename: 30
+    high_entropy: 25
+    cpu_spike: 15
+    unknown_program: 10
+  maximum_score: 100
+  # Deterministic non-overlapping severity bands:
+  # Normal: 0..40, Warning: 41..69, Critical: 70..100
+  severity_bands:
+    normal_max: 40
+    warning_max: 69
+    critical_min: 70
+
+response:
+  copy_evidence: true
+  quarantine_path: data/quarantine
+  process_termination_enabled: false
+  process_termination_simulation_only: true
+  incident_cooldown_seconds: 30
+
+logging:
+  directory: logs
+  rotation: 10 MB
+  retention: 7 days
+  level: INFO

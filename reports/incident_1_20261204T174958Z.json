@@ -1,0 +1,1318 @@
+{
+  "incident_id": 1,
+  "created_at": "2026-12-04T17:49:56.854103",
+  "generated_at": "2026-12-04T17:49:58.767160Z",
+  "severity": "Critical",
+  "score": 95,
+  "status": "open",
+  "simulation_mode": true,
+  "summary": "Critical ransomware-like activity detected: score=95/100, affected_files=45, modified_rate=70.0/min, renames=10",
+  "suspect_process": {
+    "status": "best_effort_correlated",
+    "name": "pid-188",
+    "pid": 188,
+    "note": "Best-effort correlation using process snapshots in the detection window; verify originating process independently on the host."
+  },
+  "triggered_signals": [
+    {
+      "signal": "rapid_encryption",
+      "triggered": true,
+      "weight": 40,
+      "contribution": 40,
+      "reason": "70 create/modify events in 60s (70.0/min)"
+    },
+    {
+      "signal": "mass_rename",
+      "triggered": true,
+      "weight": 30,
+      "contribution": 30,
+      "reason": "renames=10, extension_changes=10, suspicious_extensions=10"
+    },
+    {
+      "signal": "high_entropy",
+      "triggered": true,
+      "weight": 25,
+      "contribution": 25,
+      "reason": "average_entropy=7.978 across 10 sample(s)"
+    },
+    {
+      "signal": "cpu_spike",
+      "triggered": false,
+      "weight": 15,
+      "contribution": 0,
+      "reason": "max_process_cpu=0.0%"
+    },
+    {
+      "signal": "unknown_program",
+      "triggered": false,
+      "weight": 10,
+      "contribution": 0,
+      "reason": "no high-activity unknown processes correlated"
+    }
+  ],
+  "affected_file_count": 45,
+  "affected_files": [
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_000.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_001.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_002.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_003.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_004.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_005.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_006.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_007.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_008.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_009.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_010.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_011.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_012.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_013.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_014.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_015.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_016.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_017.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_018.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_019.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_020.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_021.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_022.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_023.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_024.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_025.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_026.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_027.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_028.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_029.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_030.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_031.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_032.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_033.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_034.txt",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_000.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_001.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_002.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_003.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_004.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_005.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_006.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_007.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_008.txt.locked",
+    "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_009.txt.locked"
+  ],
+  "evidence_directory": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T174956Z",
+  "evidence_copies": [
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_000.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.826428Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_001.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.826428Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_002.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.826428Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_003.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.826428Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_004.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.826428Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_005.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.826428Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_006.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.826428Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_007.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.826428Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_008.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.826428Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_009.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.826428Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_010.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.826428Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_011.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.826428Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_012.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.826428Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_013.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.833582Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_014.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.833582Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_015.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.833582Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_016.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.833582Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_017.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.833582Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_018.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.833582Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_019.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.833582Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_020.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.836258Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_021.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.836258Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_022.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.836258Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_023.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.836258Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_024.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.837478Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_025.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.837478Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_026.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.837478Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_027.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.837478Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_028.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.837478Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_029.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.838476Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_030.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.838476Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_031.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.838476Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_032.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.838476Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_033.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.839478Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_034.txt",
+      "destination_path": null,
+      "copied_at": "2026-12-04T17:49:56.839478Z",
+      "status": "unavailable_missing",
+      "sha256": null,
+      "file_size": null,
+      "detail": "Original file no longer exists (e.g. deleted or renamed)"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_000.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T174956Z\\sim_doc_000.txt.locked",
+      "copied_at": "2026-12-04T17:49:56.842475Z",
+      "status": "copied",
+      "sha256": "884e230d442428910fecef98732d63d605f7a5514cc98de5bdbd9506472cd10a",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_001.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T174956Z\\sim_doc_001.txt.locked",
+      "copied_at": "2026-12-04T17:49:56.843476Z",
+      "status": "copied",
+      "sha256": "a1364bbdeffdaab4998f30481a2a51c967aaaa07c1d963c63cff2274b4dfab25",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_002.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T174956Z\\sim_doc_002.txt.locked",
+      "copied_at": "2026-12-04T17:49:56.845476Z",
+      "status": "copied",
+      "sha256": "f19c911cb7bfb45529031fd6832771d2dcfbf873339c0bb7da614ebe102d9584",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_003.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T174956Z\\sim_doc_003.txt.locked",
+      "copied_at": "2026-12-04T17:49:56.846476Z",
+      "status": "copied",
+      "sha256": "9e4dfba82e54191701c0c40093c1cf9bc3b53a43d3bd35567bd02019dc58f4c3",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_004.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T174956Z\\sim_doc_004.txt.locked",
+      "copied_at": "2026-12-04T17:49:56.847252Z",
+      "status": "copied",
+      "sha256": "c8dd06987091ed4a3b819c2a196e67a24c4e0be75aff02613d8aba1fe50e5ac7",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_005.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T174956Z\\sim_doc_005.txt.locked",
+      "copied_at": "2026-12-04T17:49:56.847252Z",
+      "status": "copied",
+      "sha256": "7bd3611efde247192674f9a2e70f1d49c82d87e9ca5b7f1a478502f83ef540a2",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_006.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T174956Z\\sim_doc_006.txt.locked",
+      "copied_at": "2026-12-04T17:49:56.847252Z",
+      "status": "copied",
+      "sha256": "1d7fcdd9d42044faee359d7651963a79f1a91a5e195fc9f60ac33a3358367de8",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_007.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T174956Z\\sim_doc_007.txt.locked",
+      "copied_at": "2026-12-04T17:49:56.847252Z",
+      "status": "copied",
+      "sha256": "30892538298826c8db4d2e66ecdd71945ccbb014472ab71b0e7859cf382b9b31",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_008.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T174956Z\\sim_doc_008.txt.locked",
+      "copied_at": "2026-12-04T17:49:56.854103Z",
+      "status": "copied",
+      "sha256": "c6053b90184e9a45809dc30f7185575dccf78b7595dc197a89720c919c6e4cbe",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    },
+    {
+      "source_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_009.txt.locked",
+      "destination_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\quarantine\\incident_20261204T174956Z\\sim_doc_009.txt.locked",
+      "copied_at": "2026-12-04T17:49:56.854103Z",
+      "status": "copied",
+      "sha256": "a59196b2c45db595bb4ebddf5197ab2dae58274b4c8aee9066b182359a414fca",
+      "file_size": 8192,
+      "detail": "Copied to quarantine in simulation mode; original untouched"
+    }
+  ],
+  "timeline": [
+    {
+      "event_id": 1,
+      "timestamp": "2026-12-04T17:49:56.640413",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_000.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 2,
+      "timestamp": "2026-12-04T17:49:56.640413",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_000.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 3,
+      "timestamp": "2026-12-04T17:49:56.645799",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_001.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 4,
+      "timestamp": "2026-12-04T17:49:56.680993",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_001.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 5,
+      "timestamp": "2026-12-04T17:49:56.680993",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_002.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 6,
+      "timestamp": "2026-12-04T17:49:56.680993",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_002.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 7,
+      "timestamp": "2026-12-04T17:49:56.687833",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_003.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 8,
+      "timestamp": "2026-12-04T17:49:56.687833",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_003.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 9,
+      "timestamp": "2026-12-04T17:49:56.687833",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_004.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 10,
+      "timestamp": "2026-12-04T17:49:56.687833",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_004.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 11,
+      "timestamp": "2026-12-04T17:49:56.687833",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_005.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 12,
+      "timestamp": "2026-12-04T17:49:56.694888",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_005.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 13,
+      "timestamp": "2026-12-04T17:49:56.694888",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_006.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 14,
+      "timestamp": "2026-12-04T17:49:56.694888",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_006.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 15,
+      "timestamp": "2026-12-04T17:49:56.694888",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_007.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 16,
+      "timestamp": "2026-12-04T17:49:56.701683",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_007.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 17,
+      "timestamp": "2026-12-04T17:49:56.701683",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_008.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 18,
+      "timestamp": "2026-12-04T17:49:56.701683",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_008.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 19,
+      "timestamp": "2026-12-04T17:49:56.701683",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_009.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 20,
+      "timestamp": "2026-12-04T17:49:56.701683",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_009.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 21,
+      "timestamp": "2026-12-04T17:49:56.708656",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_010.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 22,
+      "timestamp": "2026-12-04T17:49:56.709664",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_010.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 23,
+      "timestamp": "2026-12-04T17:49:56.709664",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_011.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 24,
+      "timestamp": "2026-12-04T17:49:56.709664",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_011.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 25,
+      "timestamp": "2026-12-04T17:49:56.709664",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_012.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 26,
+      "timestamp": "2026-12-04T17:49:56.715515",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_012.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 27,
+      "timestamp": "2026-12-04T17:49:56.715515",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_013.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 28,
+      "timestamp": "2026-12-04T17:49:56.715515",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_013.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 29,
+      "timestamp": "2026-12-04T17:49:56.715515",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_014.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 30,
+      "timestamp": "2026-12-04T17:49:56.715515",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_014.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 31,
+      "timestamp": "2026-12-04T17:49:56.722488",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_015.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 32,
+      "timestamp": "2026-12-04T17:49:56.722488",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_015.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 33,
+      "timestamp": "2026-12-04T17:49:56.722488",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_016.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 34,
+      "timestamp": "2026-12-04T17:49:56.729140",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_016.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 35,
+      "timestamp": "2026-12-04T17:49:56.729140",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_017.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 36,
+      "timestamp": "2026-12-04T17:49:56.729140",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_017.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 37,
+      "timestamp": "2026-12-04T17:49:56.729140",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_018.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 38,
+      "timestamp": "2026-12-04T17:49:56.736401",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_018.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 39,
+      "timestamp": "2026-12-04T17:49:56.736401",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_019.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 40,
+      "timestamp": "2026-12-04T17:49:56.736401",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_019.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 41,
+      "timestamp": "2026-12-04T17:49:56.736401",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_020.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 42,
+      "timestamp": "2026-12-04T17:49:56.743375",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_020.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 43,
+      "timestamp": "2026-12-04T17:49:56.744380",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_021.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 44,
+      "timestamp": "2026-12-04T17:49:56.747377",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_021.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 45,
+      "timestamp": "2026-12-04T17:49:56.748402",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_022.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 46,
+      "timestamp": "2026-12-04T17:49:56.750388",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_022.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 47,
+      "timestamp": "2026-12-04T17:49:56.752386",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_023.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 48,
+      "timestamp": "2026-12-04T17:49:56.754300",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_023.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 49,
+      "timestamp": "2026-12-04T17:49:56.756298",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_024.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 50,
+      "timestamp": "2026-12-04T17:49:56.757299",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_024.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 51,
+      "timestamp": "2026-12-04T17:49:56.759298",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_025.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 52,
+      "timestamp": "2026-12-04T17:49:56.761298",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_025.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 53,
+      "timestamp": "2026-12-04T17:49:56.762298",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_026.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 54,
+      "timestamp": "2026-12-04T17:49:56.764298",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_026.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 55,
+      "timestamp": "2026-12-04T17:49:56.766299",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_027.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 56,
+      "timestamp": "2026-12-04T17:49:56.769017",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_027.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 57,
+      "timestamp": "2026-12-04T17:49:56.771006",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_028.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 58,
+      "timestamp": "2026-12-04T17:49:56.773005",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_028.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 59,
+      "timestamp": "2026-12-04T17:49:56.774192",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_029.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 60,
+      "timestamp": "2026-12-04T17:49:56.776275",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_029.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 61,
+      "timestamp": "2026-12-04T17:49:56.778269",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_030.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 62,
+      "timestamp": "2026-12-04T17:49:56.779286",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_030.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 63,
+      "timestamp": "2026-12-04T17:49:56.781847",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_031.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 64,
+      "timestamp": "2026-12-04T17:49:56.782850",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_031.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 65,
+      "timestamp": "2026-12-04T17:49:56.784839",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_032.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 66,
+      "timestamp": "2026-12-04T17:49:56.786838",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_032.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 67,
+      "timestamp": "2026-12-04T17:49:56.788913",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_033.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 68,
+      "timestamp": "2026-12-04T17:49:56.789910",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_033.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 69,
+      "timestamp": "2026-12-04T17:49:56.791902",
+      "event_type": "create",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_034.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 70,
+      "timestamp": "2026-12-04T17:49:56.794375",
+      "event_type": "modify",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_034.txt",
+      "old_path": null,
+      "file_extension": ".txt",
+      "entropy": null,
+      "entropy_status": "file_not_found"
+    },
+    {
+      "event_id": 71,
+      "timestamp": "2026-12-04T17:49:56.796736",
+      "event_type": "rename",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_000.txt.locked",
+      "old_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_000.txt",
+      "file_extension": ".locked",
+      "entropy": 7.976941,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 72,
+      "timestamp": "2026-12-04T17:49:56.801732",
+      "event_type": "rename",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_001.txt.locked",
+      "old_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_001.txt",
+      "file_extension": ".locked",
+      "entropy": 7.977574,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 73,
+      "timestamp": "2026-12-04T17:49:56.804872",
+      "event_type": "rename",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_002.txt.locked",
+      "old_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_002.txt",
+      "file_extension": ".locked",
+      "entropy": 7.976723,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 74,
+      "timestamp": "2026-12-04T17:49:56.808197",
+      "event_type": "rename",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_003.txt.locked",
+      "old_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_003.txt",
+      "file_extension": ".locked",
+      "entropy": 7.978688,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 75,
+      "timestamp": "2026-12-04T17:49:56.811036",
+      "event_type": "rename",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_004.txt.locked",
+      "old_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_004.txt",
+      "file_extension": ".locked",
+      "entropy": 7.979716,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 76,
+      "timestamp": "2026-12-04T17:49:56.814038",
+      "event_type": "rename",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_005.txt.locked",
+      "old_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_005.txt",
+      "file_extension": ".locked",
+      "entropy": 7.975662,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 77,
+      "timestamp": "2026-12-04T17:49:56.816437",
+      "event_type": "rename",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_006.txt.locked",
+      "old_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_006.txt",
+      "file_extension": ".locked",
+      "entropy": 7.9812,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 78,
+      "timestamp": "2026-12-04T17:49:56.819429",
+      "event_type": "rename",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_007.txt.locked",
+      "old_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_007.txt",
+      "file_extension": ".locked",
+      "entropy": 7.977411,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 79,
+      "timestamp": "2026-12-04T17:49:56.822434",
+      "event_type": "rename",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_008.txt.locked",
+      "old_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_008.txt",
+      "file_extension": ".locked",
+      "entropy": 7.977174,
+      "entropy_status": "ok"
+    },
+    {
+      "event_id": 80,
+      "timestamp": "2026-12-04T17:49:56.825434",
+      "event_type": "rename",
+      "file_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_009.txt.locked",
+      "old_path": "R:\\github_repos\\Internmo-Projects\\internmo-2\\data\\sandbox\\sim_doc_009.txt",
+      "file_extension": ".locked",
+      "entropy": 7.975809,
+      "entropy_status": "ok"
+    }
+  ],
+  "recommendations": [
+    "Review the event timeline and verify whether activity aligns with authorized backup, compression, or software deployment.",
+    "Inspect high-entropy modified files in the preserved quarantine copies to distinguish encrypted output from compressed archives.",
+    "Check renamed files and newly appended extensions for unauthorized encryption markers.",
+    "Investigate correlated process 'pid-188' (executable path, parent process, and command-line history) before taking host containment action.",
+    "Preserve the quarantine evidence bundle and SHA-256 checksums for forensic review; originals were left untouched in simulation mode."
+  ]
+}

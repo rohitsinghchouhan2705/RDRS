@@ -1,0 +1,17 @@
+services:
+  rdrs:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: rdrs-app
+    ports:
+      - "8000:8000"
+    volumes:
+      # Explicit project-scoped directories only; never mount broad host or personal folders
+      - ./config.yaml:/app/config.yaml:ro
+      - ./data:/app/data
+      - ./logs:/app/logs
+      - ./reports:/app/reports
+    environment:
+      - RDRS_SIMULATION_MODE=true
+    restart: unless-stopped

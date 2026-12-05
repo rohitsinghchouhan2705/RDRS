@@ -1,0 +1,142 @@
+section,key,value_1,value_2,value_3,value_4
+incident,incident_id,1,,,
+incident,created_at,2026-12-04T17:49:56.854103,,,
+incident,severity,Critical,95,open,
+incident,simulation_mode,True,,,
+incident,summary,"Critical ransomware-like activity detected: score=95/100, affected_files=45, modified_rate=70.0/min, renames=10",,,
+suspect_process,best_effort_correlated,pid-188,188,Best-effort correlation using process snapshots in the detection window; verify originating process independently on the host.,
+signal,rapid_encryption,triggered=True,contribution=40/40,70 create/modify events in 60s (70.0/min),
+signal,mass_rename,triggered=True,contribution=30/30,"renames=10, extension_changes=10, suspicious_extensions=10",
+signal,high_entropy,triggered=True,contribution=25/25,average_entropy=7.978 across 10 sample(s),
+signal,cpu_spike,triggered=False,contribution=0/15,max_process_cpu=0.0%,
+signal,unknown_program,triggered=False,contribution=0/10,no high-activity unknown processes correlated,
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_000.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_001.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_002.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_003.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_004.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_005.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_006.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_007.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_008.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_009.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_010.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_011.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_012.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_013.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_014.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_015.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_016.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_017.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_018.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_019.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_020.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_021.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_022.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_023.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_024.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_025.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_026.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_027.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_028.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_029.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_030.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_031.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_032.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_033.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,unavailable_missing,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_034.txt,,,Original file no longer exists (e.g. deleted or renamed)
+evidence,copied,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_000.txt.locked,R:\github_repos\Internmo-Projects\internmo-2\data\quarantine\incident_20261204T174956Z\sim_doc_000.txt.locked,884e230d442428910fecef98732d63d605f7a5514cc98de5bdbd9506472cd10a,Copied to quarantine in simulation mode; original untouched
+evidence,copied,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_001.txt.locked,R:\github_repos\Internmo-Projects\internmo-2\data\quarantine\incident_20261204T174956Z\sim_doc_001.txt.locked,a1364bbdeffdaab4998f30481a2a51c967aaaa07c1d963c63cff2274b4dfab25,Copied to quarantine in simulation mode; original untouched
+evidence,copied,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_002.txt.locked,R:\github_repos\Internmo-Projects\internmo-2\data\quarantine\incident_20261204T174956Z\sim_doc_002.txt.locked,f19c911cb7bfb45529031fd6832771d2dcfbf873339c0bb7da614ebe102d9584,Copied to quarantine in simulation mode; original untouched
+evidence,copied,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_003.txt.locked,R:\github_repos\Internmo-Projects\internmo-2\data\quarantine\incident_20261204T174956Z\sim_doc_003.txt.locked,9e4dfba82e54191701c0c40093c1cf9bc3b53a43d3bd35567bd02019dc58f4c3,Copied to quarantine in simulation mode; original untouched
+evidence,copied,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_004.txt.locked,R:\github_repos\Internmo-Projects\internmo-2\data\quarantine\incident_20261204T174956Z\sim_doc_004.txt.locked,c8dd06987091ed4a3b819c2a196e67a24c4e0be75aff02613d8aba1fe50e5ac7,Copied to quarantine in simulation mode; original untouched
+evidence,copied,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_005.txt.locked,R:\github_repos\Internmo-Projects\internmo-2\data\quarantine\incident_20261204T174956Z\sim_doc_005.txt.locked,7bd3611efde247192674f9a2e70f1d49c82d87e9ca5b7f1a478502f83ef540a2,Copied to quarantine in simulation mode; original untouched
+evidence,copied,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_006.txt.locked,R:\github_repos\Internmo-Projects\internmo-2\data\quarantine\incident_20261204T174956Z\sim_doc_006.txt.locked,1d7fcdd9d42044faee359d7651963a79f1a91a5e195fc9f60ac33a3358367de8,Copied to quarantine in simulation mode; original untouched
+evidence,copied,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_007.txt.locked,R:\github_repos\Internmo-Projects\internmo-2\data\quarantine\incident_20261204T174956Z\sim_doc_007.txt.locked,30892538298826c8db4d2e66ecdd71945ccbb014472ab71b0e7859cf382b9b31,Copied to quarantine in simulation mode; original untouched
+evidence,copied,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_008.txt.locked,R:\github_repos\Internmo-Projects\internmo-2\data\quarantine\incident_20261204T174956Z\sim_doc_008.txt.locked,c6053b90184e9a45809dc30f7185575dccf78b7595dc197a89720c919c6e4cbe,Copied to quarantine in simulation mode; original untouched
+evidence,copied,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_009.txt.locked,R:\github_repos\Internmo-Projects\internmo-2\data\quarantine\incident_20261204T174956Z\sim_doc_009.txt.locked,a59196b2c45db595bb4ebddf5197ab2dae58274b4c8aee9066b182359a414fca,Copied to quarantine in simulation mode; original untouched
+timeline,2026-12-04T17:49:56.640413,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_000.txt,,file_not_found
+timeline,2026-12-04T17:49:56.640413,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_000.txt,,file_not_found
+timeline,2026-12-04T17:49:56.645799,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_001.txt,,file_not_found
+timeline,2026-12-04T17:49:56.680993,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_001.txt,,file_not_found
+timeline,2026-12-04T17:49:56.680993,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_002.txt,,file_not_found
+timeline,2026-12-04T17:49:56.680993,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_002.txt,,file_not_found
+timeline,2026-12-04T17:49:56.687833,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_003.txt,,file_not_found
+timeline,2026-12-04T17:49:56.687833,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_003.txt,,file_not_found
+timeline,2026-12-04T17:49:56.687833,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_004.txt,,file_not_found
+timeline,2026-12-04T17:49:56.687833,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_004.txt,,file_not_found
+timeline,2026-12-04T17:49:56.687833,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_005.txt,,file_not_found
+timeline,2026-12-04T17:49:56.694888,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_005.txt,,file_not_found
+timeline,2026-12-04T17:49:56.694888,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_006.txt,,file_not_found
+timeline,2026-12-04T17:49:56.694888,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_006.txt,,file_not_found
+timeline,2026-12-04T17:49:56.694888,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_007.txt,,file_not_found
+timeline,2026-12-04T17:49:56.701683,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_007.txt,,file_not_found
+timeline,2026-12-04T17:49:56.701683,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_008.txt,,file_not_found
+timeline,2026-12-04T17:49:56.701683,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_008.txt,,file_not_found
+timeline,2026-12-04T17:49:56.701683,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_009.txt,,file_not_found
+timeline,2026-12-04T17:49:56.701683,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_009.txt,,file_not_found
+timeline,2026-12-04T17:49:56.708656,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_010.txt,,file_not_found
+timeline,2026-12-04T17:49:56.709664,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_010.txt,,file_not_found
+timeline,2026-12-04T17:49:56.709664,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_011.txt,,file_not_found
+timeline,2026-12-04T17:49:56.709664,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_011.txt,,file_not_found
+timeline,2026-12-04T17:49:56.709664,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_012.txt,,file_not_found
+timeline,2026-12-04T17:49:56.715515,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_012.txt,,file_not_found
+timeline,2026-12-04T17:49:56.715515,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_013.txt,,file_not_found
+timeline,2026-12-04T17:49:56.715515,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_013.txt,,file_not_found
+timeline,2026-12-04T17:49:56.715515,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_014.txt,,file_not_found
+timeline,2026-12-04T17:49:56.715515,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_014.txt,,file_not_found
+timeline,2026-12-04T17:49:56.722488,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_015.txt,,file_not_found
+timeline,2026-12-04T17:49:56.722488,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_015.txt,,file_not_found
+timeline,2026-12-04T17:49:56.722488,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_016.txt,,file_not_found
+timeline,2026-12-04T17:49:56.729140,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_016.txt,,file_not_found
+timeline,2026-12-04T17:49:56.729140,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_017.txt,,file_not_found
+timeline,2026-12-04T17:49:56.729140,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_017.txt,,file_not_found
+timeline,2026-12-04T17:49:56.729140,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_018.txt,,file_not_found
+timeline,2026-12-04T17:49:56.736401,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_018.txt,,file_not_found
+timeline,2026-12-04T17:49:56.736401,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_019.txt,,file_not_found
+timeline,2026-12-04T17:49:56.736401,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_019.txt,,file_not_found
+timeline,2026-12-04T17:49:56.736401,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_020.txt,,file_not_found
+timeline,2026-12-04T17:49:56.743375,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_020.txt,,file_not_found
+timeline,2026-12-04T17:49:56.744380,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_021.txt,,file_not_found
+timeline,2026-12-04T17:49:56.747377,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_021.txt,,file_not_found
+timeline,2026-12-04T17:49:56.748402,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_022.txt,,file_not_found
+timeline,2026-12-04T17:49:56.750388,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_022.txt,,file_not_found
+timeline,2026-12-04T17:49:56.752386,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_023.txt,,file_not_found
+timeline,2026-12-04T17:49:56.754300,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_023.txt,,file_not_found
+timeline,2026-12-04T17:49:56.756298,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_024.txt,,file_not_found
+timeline,2026-12-04T17:49:56.757299,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_024.txt,,file_not_found
+timeline,2026-12-04T17:49:56.759298,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_025.txt,,file_not_found
+timeline,2026-12-04T17:49:56.761298,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_025.txt,,file_not_found
+timeline,2026-12-04T17:49:56.762298,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_026.txt,,file_not_found
+timeline,2026-12-04T17:49:56.764298,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_026.txt,,file_not_found
+timeline,2026-12-04T17:49:56.766299,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_027.txt,,file_not_found
+timeline,2026-12-04T17:49:56.769017,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_027.txt,,file_not_found
+timeline,2026-12-04T17:49:56.771006,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_028.txt,,file_not_found
+timeline,2026-12-04T17:49:56.773005,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_028.txt,,file_not_found
+timeline,2026-12-04T17:49:56.774192,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_029.txt,,file_not_found
+timeline,2026-12-04T17:49:56.776275,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_029.txt,,file_not_found
+timeline,2026-12-04T17:49:56.778269,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_030.txt,,file_not_found
+timeline,2026-12-04T17:49:56.779286,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_030.txt,,file_not_found
+timeline,2026-12-04T17:49:56.781847,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_031.txt,,file_not_found
+timeline,2026-12-04T17:49:56.782850,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_031.txt,,file_not_found
+timeline,2026-12-04T17:49:56.784839,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_032.txt,,file_not_found
+timeline,2026-12-04T17:49:56.786838,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_032.txt,,file_not_found
+timeline,2026-12-04T17:49:56.788913,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_033.txt,,file_not_found
+timeline,2026-12-04T17:49:56.789910,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_033.txt,,file_not_found
+timeline,2026-12-04T17:49:56.791902,create,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_034.txt,,file_not_found
+timeline,2026-12-04T17:49:56.794375,modify,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_034.txt,,file_not_found
+timeline,2026-12-04T17:49:56.796736,rename,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_000.txt.locked,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_000.txt,7.976941
+timeline,2026-12-04T17:49:56.801732,rename,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_001.txt.locked,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_001.txt,7.977574
+timeline,2026-12-04T17:49:56.804872,rename,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_002.txt.locked,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_002.txt,7.976723
+timeline,2026-12-04T17:49:56.808197,rename,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_003.txt.locked,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_003.txt,7.978688
+timeline,2026-12-04T17:49:56.811036,rename,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_004.txt.locked,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_004.txt,7.979716
+timeline,2026-12-04T17:49:56.814038,rename,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_005.txt.locked,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_005.txt,7.975662
+timeline,2026-12-04T17:49:56.816437,rename,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_006.txt.locked,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_006.txt,7.9812
+timeline,2026-12-04T17:49:56.819429,rename,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_007.txt.locked,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_007.txt,7.977411
+timeline,2026-12-04T17:49:56.822434,rename,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_008.txt.locked,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_008.txt,7.977174
+timeline,2026-12-04T17:49:56.825434,rename,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_009.txt.locked,R:\github_repos\Internmo-Projects\internmo-2\data\sandbox\sim_doc_009.txt,7.975809
+recommendation,1,"Review the event timeline and verify whether activity aligns with authorized backup, compression, or software deployment.",,,
+recommendation,2,Inspect high-entropy modified files in the preserved quarantine copies to distinguish encrypted output from compressed archives.,,,
+recommendation,3,Check renamed files and newly appended extensions for unauthorized encryption markers.,,,
+recommendation,4,"Investigate correlated process 'pid-188' (executable path, parent process, and command-line history) before taking host containment action.",,,
+recommendation,5,Preserve the quarantine evidence bundle and SHA-256 checksums for forensic review; originals were left untouched in simulation mode.,,,

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>RDRS Incident Report #{{ report.incident_id }}</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; color: #1f2937; line-height: 1.45; }
+    h1, h2 { color: #0f172a; border-bottom: 1px solid #cbd5e1; padding-bottom: 0.3rem; }
+    .badge { display: inline-block; padding: 0.25rem 0.6rem; border-radius: 4px; font-weight: bold; }
+    .Critical { background: #dc2626; color: #fff; }
+    .Warning { background: #d97706; color: #fff; }
+    .Normal { background: #16a34a; color: #fff; }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.9rem; }
+    th, td { border: 1px solid #cbd5e1; padding: 0.45rem 0.6rem; text-align: left; word-break: break-all; }
+    th { background: #f1f5f9; }
+    code { background: #f1f5f9; padding: 0.1rem 0.3rem; border-radius: 3px; }
+  </style>
+</head>
+<body>
+  <h1>RDRS Incident Evidence Report #{{ report.incident_id }}</h1>
+  <p>
+    <strong>Severity:</strong> <span class="badge {{ report.severity }}">{{ report.severity }}</span>
+    &nbsp;|&nbsp; <strong>Threat Score:</strong> {{ report.score }}/100
+    &nbsp;|&nbsp; <strong>Simulation Mode:</strong> {{ report.simulation_mode }}
+  </p>
+  <p>
+    <strong>Created At:</strong> {{ report.created_at.isoformat() }}<br />
+    <strong>Generated At:</strong> {{ report.generated_at.isoformat() }}<br />
+    <strong>Summary:</strong> {{ report.summary }}
+  </p>
+
+  <h2>Suspect Process Attribution</h2>
+  <p>
+    <strong>Status:</strong> {{ report.suspect_process.status }} |
+    <strong>Process:</strong> {{ report.suspect_process.name or "unavailable" }} |
+    <strong>PID:</strong> {{ report.suspect_process.pid if report.suspect_process.pid is not none else "unavailable" }}<br />
+    <em>{{ report.suspect_process.note }}</em>
+  </p>
+
+  <h2>Triggered Signals</h2>
+  <table>
+    <thead><tr><th>Signal</th><th>Triggered</th><th>Contribution</th><th>Reason</th></tr></thead>
+    <tbody>
+      {% for sig in report.triggered_signals %}
+      <tr>
+        <td>{{ sig.signal }}</td>
+        <td>{{ sig.triggered }}</td>
+        <td>{{ sig.contribution }}/{{ sig.weight }}</td>
+        <td>{{ sig.reason }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+
+  <h2>Evidence Copies (Simulation Quarantine)</h2>
+  <p><strong>Evidence Directory:</strong> <code>{{ report.evidence_directory or "none" }}</code></p>
+  <table>
+    <thead><tr><th>Status</th><th>Source Path</th><th>Destination Path</th><th>SHA-256</th></tr></thead>
+    <tbody>
+      {% for ev in report.evidence_copies %}
+      <tr>
+        <td>{{ ev.status }}</td>
+        <td><code>{{ ev.source_path }}</code></td>
+        <td><code>{{ ev.destination_path or "unavailable" }}</code></td>
+        <td><code>{{ ev.sha256 or "-" }}</code></td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+
+  <h2>Event Timeline ({{ report.timeline | length }} events)</h2>
+  <table>
+    <thead><tr><th>Timestamp</th><th>Type</th><th>File Path</th><th>Entropy</th></tr></thead>
+    <tbody>
+      {% for evt in report.timeline %}
+      <tr>
+        <td>{{ evt.timestamp.isoformat() }}</td>
+        <td>{{ evt.event_type }}</td>
+        <td><code>{{ evt.file_path }}</code></td>
+        <td>{{ "%.3f"|format(evt.entropy) if evt.entropy is not none else evt.entropy_status }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+
+  <h2>Analyst Recommendations</h2>
+  <ul>
+    {% for rec in report.recommendations %}
+    <li>{{ rec }}</li>
+    {% endfor %}
+  </ul>
+</body>
+</html>

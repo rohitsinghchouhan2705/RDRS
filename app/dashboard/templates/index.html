@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RDRS — Ransomware Detection &amp; Response Dashboard</title>
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/static/css/dashboard.css" />
+</head>
+<body class="rdrs-body">
+  <nav class="navbar navbar-expand-lg border-bottom border-secondary-subtle px-3 py-2 rdrs-navbar">
+    <div class="container-fluid">
+      <div class="d-flex align-items-center gap-3">
+        <span class="rdrs-brand-dot" id="healthDot"></span>
+        <div>
+          <span class="navbar-brand fw-semibold mb-0 h5">RDRS Security Console</span>
+          <div class="small text-secondary" id="watchedPathsLabel">Watching: loading...</div>
+        </div>
+      </div>
+
+      <div class="d-flex flex-wrap align-items-center gap-2">
+        <span class="badge text-bg-info" id="simModeBadge">SIMULATION MODE</span>
+        <span class="badge text-bg-secondary" id="monitorStateBadge">Monitor: checking...</span>
+        <span class="small text-secondary" id="pollStatusLabel">Last sync: --</span>
+        <button class="btn btn-sm btn-outline-light" id="scanBtn" type="button">
+          Scan Sandbox
+        </button>
+        <button class="btn btn-sm btn-outline-secondary" id="refreshBtn" type="button">
+          Refresh
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container-fluid py-3 px-3 px-lg-4">
+    <!-- Connection / Stale Alert Banner -->
+    <div id="connectionBanner" class="alert alert-danger d-none mb-3" role="alert"></div>
+    <div id="staleBanner" class="alert alert-warning d-none mb-3" role="alert">
+      Dashboard data may be stale. Attempting to reconnect to RDRS API...
+    </div>
+
+    <!-- Top Summary Row -->
+    <div class="row g-3 mb-3">
+      <!-- Threat Score & Severity -->
+      <div class="col-12 col-lg-5">
+        <div class="card rdrs-card h-100">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-start mb-2">
+              <div>
+                <h6 class="text-uppercase text-secondary small mb-1">Current Threat Level</h6>
+                <div class="d-flex align-items-baseline gap-2">
+                  <span class="display-5 fw-bold" id="threatScoreValue">0</span>
+                  <span class="text-secondary">/ 100</span>
+                </div>
+              </div>
+              <span class="badge fs-6 px-3 py-2 text-bg-success" id="severityBadge">Normal</span>
+            </div>
+
+            <div class="progress rdrs-progress mb-3" role="progressbar" aria-label="Threat score">
+              <div
+                id="threatScoreBar"
+                class="progress-bar bg-success"
+                style="width: 0%"
+              ></div>
+            </div>
+
+            <p class="small text-secondary mb-3" id="scoreExplanation">
+              Loading current detection state...
+            </p>
+
+            <h6 class="text-uppercase text-secondary small mb-2">Detection Signals</h6>
+            <div id="signalsContainer" class="d-flex flex-wrap gap-2">
+              <span class="text-secondary small">Waiting for evaluation...</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CPU & Entropy Chart -->
+      <div class="col-12 col-lg-7">
+        <div class="card rdrs-card h-100">
+          <div class="card-body d-flex flex-column">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <h6 class="text-uppercase text-secondary small mb-0">
+                Process CPU (%) &amp; File Entropy (0–8 bits)
+              </h6>
+              <span class="small text-secondary" id="eventStatsSummary">Total events: 0</span>
+            </div>
+            <div class="rdrs-chart-wrapper flex-grow-1 position-relative">
+              <canvas id="cpuEntropyChart"></canvas>
+              <div
+                id="chartEmptyState"
+                class="rdrs-empty-overlay text-secondary small d-none"
+              >
+                No time-series CPU or entropy samples collected yet.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Middle Row: Alerts + Top Modified Files -->
+    <div class="row g-3 mb-3">
+      <div class="col-12 col-xl-7">
+        <div class="card rdrs-card h-100">
+          <div class="card-header bg-transparent border-secondary-subtle d-flex justify-content-between align-items-center">
+            <h6 class="mb-0 text-uppercase small text-secondary">Recent Alerts</h6>
+            <span class="badge text-bg-secondary" id="alertCountBadge">0</span>
+          </div>
+          <div class="card-body p-0">
+            <div class="table-responsive rdrs-table-scroll">
+              <table class="table table-dark table-hover table-sm align-middle mb-0">
+                <thead>
+                  <tr class="text-secondary small">
+                    <th>Time</th>
+                    <th>Severity</th>
+                    <th>Score</th>
+                    <th>Message</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody id="alertsTableBody">
+                  <tr>
+                    <td colspan="5" class="text-center text-secondary py-4">Loading alerts...</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-xl-5">
+        <div class="card rdrs-card h-100">
+          <div class="card-header bg-transparent border-secondary-subtle d-flex justify-content-between align-items-center">
+            <h6 class="mb-0 text-uppercase small text-secondary">Top Modified Files</h6>
+            <span class="small text-secondary">Event frequency &amp; peak entropy</span>
+          </div>
+          <div class="card-body p-0">
+            <div class="table-responsive rdrs-table-scroll">
+              <table class="table table-dark table-hover table-sm align-middle mb-0">
+                <thead>
+                  <tr class="text-secondary small">
+                    <th>File Path</th>
+                    <th class="text-end">Events</th>
+                    <th class="text-end">Max Entropy</th>
+                  </tr>
+                </thead>
+                <tbody id="topFilesTableBody">
+                  <tr>
+                    <td colspan="3" class="text-center text-secondary py-4">Loading top files...</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Row: Recent File Events + Incidents & Reports -->
+    <div class="row g-3">
+      <div class="col-12 col-xl-7">
+        <div class="card rdrs-card">
+          <div class="card-header bg-transparent border-secondary-subtle d-flex justify-content-between align-items-center">
+            <h6 class="mb-0 text-uppercase small text-secondary">Recent File Events</h6>
+            <span class="badge text-bg-secondary" id="eventsCountBadge">0</span>
+          </div>
+          <div class="card-body p-0">
+            <div class="table-responsive rdrs-table-scroll">
+              <table class="table table-dark table-hover table-sm align-middle mb-0">
+                <thead>
+                  <tr class="text-secondary small">
+                    <th>Time</th>
+                    <th>Type</th>
+                    <th>File Path</th>
+                    <th>Ext</th>
+                    <th class="text-end">Entropy</th>
+                  </tr>
+                </thead>
+                <tbody id="eventsTableBody">
+                  <tr>
+                    <td colspan="5" class="text-center text-secondary py-4">Loading file events...</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-xl-5">
+        <div class="card rdrs-card">
+          <div class="card-header bg-transparent border-secondary-subtle d-flex justify-content-between align-items-center">
+            <h6 class="mb-0 text-uppercase small text-secondary">Incidents &amp; Reports</h6>
+            <span class="badge text-bg-secondary" id="incidentCountBadge">0</span>
+          </div>
+          <div class="card-body p-0">
+            <div class="table-responsive rdrs-table-scroll">
+              <table class="table table-dark table-hover table-sm align-middle mb-0">
+                <thead>
+                  <tr class="text-secondary small">
+                    <th>ID</th>
+                    <th>Severity</th>
+                    <th>Files</th>
+                    <th>Suspect Process</th>
+                    <th>Export</th>
+                  </tr>
+                </thead>
+                <tbody id="incidentsTableBody">
+                  <tr>
+                    <td colspan="5" class="text-center text-secondary py-4">No incidents recorded.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <script src="/static/js/dashboard.js"></script>
+</body>
+</html>
